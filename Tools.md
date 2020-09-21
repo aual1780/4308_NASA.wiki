@@ -7,12 +7,12 @@
 [Real time code collab: GitDuck](https://gitduck.com/)
 
 
-#Tool Candidates
+# Tool Candidates
 https://grpc.io/docs/languages/java/quickstart/
 
 https://zeromq.org/
 
-#Misc Helpers
+# Misc Helpers
 Python SPICE port
 
 https://github.com/AndrewAnnex/SpiceyPy
